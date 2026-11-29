@@ -9,6 +9,11 @@
   },
   "plugins": [
     {
+      "name": "agent-guard-ops",
+      "source": "./agent-guard-ops",
+      "description": "Safety guards for Claude Code, three PreToolUse hooks that ask before the riskiest operations and stay silent on everyday work: irreversible deletion, takeover of the host or of the guards themselves, and secrets leaving the machine. One hook for Bash, one for MCP tools, one for the file tools. Never blocks, only asks. The host's own production paths, trusted domains and API hosts are set once in the plugin options, nothing is built into the code."
+    },
+    {
       "name": "atlassian-ops",
       "source": "./atlassian-ops",
       "description": "Atlassian Jira + Confluence Cloud ops plugin. Drive the full Jira Cloud REST API v3 and Confluence Cloud REST API v2 by curl — Jira: issues (create/edit/transition/assign, ADF bodies), JQL search, comments & worklogs, attachments & links, projects/versions/components, fields & screens, workflows/types/statuses, users & groups (accountId), permission/notification/security schemes, dashboards & filters, plans & teams; Confluence: pages & blog posts (versioned, storage/ADF bodies), spaces & permissions, comments & attachments, labels & content properties. Authenticates with Atlassian Cloud Basic auth (ATLASSIAN_EMAIL + ATLASSIAN_API_TOKEN) against ATLASSIAN_SITE_URL."
@@ -197,6 +202,11 @@
       "name": "stack-flask-sqlalchemy",
       "source": "./stack-flask-sqlalchemy",
       "description": "Flask + SQLAlchemy architecture plugin. How the application factory, the Flask-SQLAlchemy session, Alembic migrations and Jinja2 templates fit together: where db is created, the app context, the transaction boundary, expire_on_commit, N+1 at the route-to-template edge, and a full-feature recipe. Tool knowledge comes from its dependencies flask-dev and sqlalchemy-dev."
+    },
+    {
+      "name": "superpowers-ops",
+      "source": "./superpowers-ops",
+      "description": "A development process on top of the superpowers plugin: TDD chosen by the kind of work without asking, reviews by size and risk, a re-review only after a Critical finding, the tests of what changed while working and the whole run once at the end, a quick lane for small edits, and a code-reviewer agent on `opus`. Adds a short summary of the rules to every session and reminds the rules right after a superpowers skill loads."
     },
     {
       "name": "taiga-ops",

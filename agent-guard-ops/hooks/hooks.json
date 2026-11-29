@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      {
+        "command": "bash \"./hooks/guard-bash.sh\"",
+        "matcher": "Bash",
+        "timeout": 15
+      },
+      {
+        "command": "bash \"./hooks/guard-mcp.sh\"",
+        "matcher": "mcp__.*",
+        "timeout": 15
+      },
+      {
+        "command": "bash \"./hooks/guard-files.sh\"",
+        "matcher": "Edit|Write|MultiEdit|NotebookEdit",
+        "timeout": 15
+      }
+    ]
+  }
+}

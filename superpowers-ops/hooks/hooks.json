@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "command": "bash \"./hooks/session-start.sh\"",
+        "matcher": "startup|resume|clear|compact",
+        "timeout": 10
+      }
+    ],
+    "postToolUse": [
+      {
+        "command": "bash \"./hooks/skill-reminder.sh\"",
+        "matcher": "Skill",
+        "timeout": 10
+      }
+    ],
+    "beforeSubmitPrompt": [
+      {
+        "command": "bash \"./hooks/quick-prefix.sh\"",
+        "timeout": 10
+      }
+    ]
+  }
+}
