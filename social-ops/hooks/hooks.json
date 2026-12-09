@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      {
+        "command": "bash \"./hooks/guard.sh\"",
+        "matcher": "Bash",
+        "timeout": 10
+      },
+      {
+        "command": "bash \"./hooks/guard.sh\"",
+        "matcher": "mcp__plugin_social-ops_postiz__.*",
+        "timeout": 10
+      }
+    ]
+  }
+}

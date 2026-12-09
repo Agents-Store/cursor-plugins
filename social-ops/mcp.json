@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "postiz": {
+      "url": "${env:POSTIZ_URL}/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${env:POSTIZ_API_KEY}"
+      }
+    }
+  }
+}
