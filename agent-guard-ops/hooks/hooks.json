@@ -17,6 +17,13 @@
         "matcher": "Edit|Write|MultiEdit|NotebookEdit",
         "timeout": 15
       }
+    ],
+    "postToolUse": [
+      {
+        "command": "bash \"./hooks/guard-bash.sh\"",
+        "matcher": "Bash",
+        "timeout": 15
+      }
     ]
   }
 }
