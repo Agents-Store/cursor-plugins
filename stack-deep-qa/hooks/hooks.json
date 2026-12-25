@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      {
+        "command": "python3 \"./hooks/guard.py\"",
+        "matcher": "Bash|Write|Edit|MultiEdit|NotebookEdit",
+        "timeout": 10
+      }
+    ]
+  }
+}
