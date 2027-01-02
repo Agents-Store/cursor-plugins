@@ -356,3 +356,10 @@
 **Fix:** Snapshots follow the servers.
 **Source:** firecrawl-mcp-server CHANGELOG 3.46.0 (2026-12-18) and 3.47.0 (2026-12-22), PR 804; apify-mcp-server release 0.25.0 (2026-12-14).
 **Severity:** Minor
+
+## 2027-01-02 — refresh: the Firecrawl MCP server changed its tool list
+
+**Problem:** The nightly contract test failed: the hosted `firecrawl` server no longer lists `firecrawl_search_feedback` and lists a new `firecrawl_batch_fs`.
+**Fix:** Only the test snapshot changed. No skill, agent or command names either tool. The server lists `firecrawl_feedback` as its one feedback tool, and a call by the old name still works.
+**Root cause:** A change at the service. Sources: `CHANGELOG.md` and `README.md` of `github.com/firecrawl/firecrawl-mcp-server`, read on 2027-01-02.
+**Severity:** Minor
